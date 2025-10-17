@@ -2,7 +2,8 @@ import { useEffect } from 'react';
 import { Tabs } from 'expo-router';
 import * as NavigationBar from 'expo-navigation-bar';
 import { StatusBar } from 'expo-status-bar';
-import { AntDesign } from '@expo/vector-icons';
+import { AntDesign, Feather, MaterialCommunityIcons } from '@expo/vector-icons';
+
 
 export default function TabLayout() {
   useEffect(() => {
@@ -26,12 +27,12 @@ export default function TabLayout() {
       >
         
         <Tabs.Screen
-          name="Manufacturing"
+          name="Feeds"
           options={{
             headerShown: true,
             title: 'Feeds',
             tabBarIcon: ({ color, size }) => (
-              <AntDesign name="dashboard" color={color} size={size} />
+              <Feather name="users" color={color} size={size} />
             ),
           }}
         />
@@ -41,7 +42,7 @@ export default function TabLayout() {
             headerShown: true,
             title: 'Decks',
             tabBarIcon: ({ color, size }) => (
-              <AntDesign name="qrcode" color={color} size={size} />
+              <AntDesign name="product" color={color} size={size} />
             ),
           }}
         />
@@ -51,7 +52,7 @@ export default function TabLayout() {
             headerShown: false,
             title: 'Search',
             tabBarIcon: ({ color, size }) => (
-              <AntDesign name="shoppingcart" color={color} size={size} />
+              <Feather name="search" color={color} size={size} />
             ),
           }}
         />
@@ -71,7 +72,7 @@ export default function TabLayout() {
             headerShown: true,
             title: 'Collections',
             tabBarIcon: ({ color, size }) => (
-              <AntDesign name="shoppingcart" color={color} size={size} />
+              <MaterialCommunityIcons name="cards-outline" color={color} size={size} />
             ),
           }}
         />
