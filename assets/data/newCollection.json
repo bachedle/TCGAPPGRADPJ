@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "name": "Mooncarcards EX",
+    "category": "Pokka Evoluti",
+    "edition": "Scarlet Fullmoon Reve",
+    "price": "250 KD"
+  },
+  {
+    "id": "2",
+    "name": "Sunflare GX",
+    "category": "Solar Tempest",
+    "edition": "Golden Horizon",
+    "price": "310 KD"
+  },
+  {
+    "id": "3",
+    "name": "Aqua Hydra",
+    "category": "Ocean Depths",
+    "edition": "Blue Mirage",
+    "price": "190 KD"
+  },
+  {
+    "id": "4",
+    "name": "Crimson Drake EX",
+    "category": "Volcanic Fury",
+    "edition": "Lava Breaker",
+    "price": "275 KD"
+  },
+  {
+    "id": "5",
+    "name": "Zephyros V",
+    "category": "Skybound Tempest",
+    "edition": "Gale Ascension",
+    "price": "230 KD"
+  },
+  {
+    "id": "6",
+    "name": "Terra Titan GX",
+    "category": "Ancient Roots",
+    "edition": "Earth’s Legacy",
+    "price": "295 KD"
+  },
+  {
+    "id": "7",
+    "name": "Noctis Umbra EX",
+    "category": "Dark Eclipse",
+    "edition": "Shadow Reign",
+    "price": "260 KD"
+  },
+  {
+    "id": "8",
+    "name": "Voltarius GX",
+    "category": "Storm Surge",
+    "edition": "Thunder Genesis",
+    "price": "340 KD"
+  },
+  {
+    "id": "9",
+    "name": "Petalflare V",
+    "category": "Blooming Fields",
+    "edition": "Verdant Blossom",
+    "price": "210 KD"
+  },
+  {
+    "id": "10",
+    "name": "Frostveil EX",
+    "category": "Glacial Crown",
+    "edition": "Frozen Dominion",
+    "price": "325 KD"
+  }
+]
